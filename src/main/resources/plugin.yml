@@ -1,0 +1,16 @@
+name: MWM-Placeholder
+version: '1.3.2'
+main: me.awabi2048.mwmplaceholder.MwmPlaceholderPlugin
+api-version: '1.21.11'
+description: Private PlaceholderAPI integration for MyWorldManager
+depend: [PlaceholderAPI]
+softdepend: [MyWorldManager, BungeeTabListPlus]
+commands:
+  mwmplaceholder:
+    description: 現在のワールドとMWM登録の読取診断
+    usage: /mwmplaceholder diagnose
+    permission: mwmplaceholder.admin
+permissions:
+  mwmplaceholder.admin:
+    description: MWM登録の診断コマンドを使用する権限
+    default: op
